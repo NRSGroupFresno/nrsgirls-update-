@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getoff.it</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo">getoff<span class="accent">.it</span></h1>
+      <p class="tagline">Just getoff.it&trade;</p>
+    </header>
+
+    <!-- Connection Status -->
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot"></span>
+        <span class="status-text" id="statusText">Not Connected</span>
+      </div>
+      <button class="btn btn-connect" id="connectBtn">
+        <span class="btn-icon">&#9889;</span>
+        Connect Device
+      </button>
+    </div>
+
+    <!-- Control Panel (hidden until connected) -->
+    <div class="control-panel" id="controlPanel">
+      <h2 class="section-title">Intensity</h2>
+
+      <div class="intensity-controls">
+        <button class="intensity-btn" data-level="0" id="offBtn">
+          <span class="intensity-icon">&#9724;</span>
+          <span class="intensity-label">Off</span>
+        </button>
+        <button class="intensity-btn" data-level="1" id="lowBtn">
+          <span class="intensity-icon">&#9675;</span>
+          <span class="intensity-label">Low</span>
+        </button>
+        <button class="intensity-btn" data-level="2" id="medBtn">
+          <span class="intensity-icon">&#9678;</span>
+          <span class="intensity-label">Med</span>
+        </button>
+        <button class="intensity-btn" data-level="3" id="highBtn">
+          <span class="intensity-icon">&#9679;</span>
+          <span class="intensity-label">High</span>
+        </button>
+      </div>
+
+      <!-- Pattern Presets -->
+      <h2 class="section-title">Patterns</h2>
+      <div class="pattern-controls">
+        <button class="pattern-btn" data-pattern="pulse" id="pulseBtn">Pulse</button>
+        <button class="pattern-btn" data-pattern="wave" id="waveBtn">Wave</button>
+        <button class="pattern-btn" data-pattern="surge" id="surgeBtn">Surge</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p class="parody-notice">Parody &bull; Satire &bull; 18+</p>
+      <a href="#" class="legal-link" id="legalLink">Legal</a>
+    </footer>
+  </div>
+
+  <!-- Age Verification Modal -->
+  <div class="modal" id="ageModal">
+    <div class="modal-content">
+      <h2>Age Verification</h2>
+      <p>This extension is intended for adults 18 years or older.</p>
+      <p>By clicking "I'm 18+" you confirm you are of legal age.</p>
+      <div class="modal-actions">
+        <button class="btn btn-confirm" id="ageConfirmBtn">I'm 18+</button>
+        <button class="btn btn-cancel" id="ageCancelBtn">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
